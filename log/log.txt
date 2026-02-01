@@ -1,0 +1,1572 @@
+Creating servo object...
+Servo created for chip 0, channel 0
+Initializing servo...
+Successfully exported PWM channel 0 on chip 0
+Set PWM period to 20000000 ns for channel 0
+Set PWM duty cycle to 1500000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 90 degrees (pulse: 1500000 ns)
+Servo initialized successfully on chip 0, channel 0
+Starting infinite servo movement from 0° to 180° and back...
+Press Ctrl+C to stop the program gracefully.
+
+--- Moving from 0° to 180° ---
+Set PWM duty cycle to 1000000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 0 degrees (pulse: 1000000 ns)
+Set PWM duty cycle to 1005555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 1 degrees (pulse: 1005555 ns)
+Set PWM duty cycle to 1011111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 2 degrees (pulse: 1011111 ns)
+Set PWM duty cycle to 1016666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 3 degrees (pulse: 1016666 ns)
+Set PWM duty cycle to 1022222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 4 degrees (pulse: 1022222 ns)
+Set PWM duty cycle to 1027777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 5 degrees (pulse: 1027777 ns)
+Set PWM duty cycle to 1033333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 6 degrees (pulse: 1033333 ns)
+Set PWM duty cycle to 1038888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 7 degrees (pulse: 1038888 ns)
+Set PWM duty cycle to 1044444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 8 degrees (pulse: 1044444 ns)
+Set PWM duty cycle to 1050000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 9 degrees (pulse: 1050000 ns)
+Set PWM duty cycle to 1055555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 10 degrees (pulse: 1055555 ns)
+Set PWM duty cycle to 1061111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 11 degrees (pulse: 1061111 ns)
+Set PWM duty cycle to 1066666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 12 degrees (pulse: 1066666 ns)
+Set PWM duty cycle to 1072222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 13 degrees (pulse: 1072222 ns)
+Set PWM duty cycle to 1077777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 14 degrees (pulse: 1077777 ns)
+Set PWM duty cycle to 1083333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 15 degrees (pulse: 1083333 ns)
+Set PWM duty cycle to 1088888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 16 degrees (pulse: 1088888 ns)
+Set PWM duty cycle to 1094444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 17 degrees (pulse: 1094444 ns)
+Set PWM duty cycle to 1100000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 18 degrees (pulse: 1100000 ns)
+Set PWM duty cycle to 1105555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 19 degrees (pulse: 1105555 ns)
+Set PWM duty cycle to 1111111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 20 degrees (pulse: 1111111 ns)
+Set PWM duty cycle to 1116666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 21 degrees (pulse: 1116666 ns)
+Set PWM duty cycle to 1122222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 22 degrees (pulse: 1122222 ns)
+Set PWM duty cycle to 1127777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 23 degrees (pulse: 1127777 ns)
+Set PWM duty cycle to 1133333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 24 degrees (pulse: 1133333 ns)
+Set PWM duty cycle to 1138888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 25 degrees (pulse: 1138888 ns)
+Set PWM duty cycle to 1144444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 26 degrees (pulse: 1144444 ns)
+Set PWM duty cycle to 1150000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 27 degrees (pulse: 1150000 ns)
+Set PWM duty cycle to 1155555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 28 degrees (pulse: 1155555 ns)
+Set PWM duty cycle to 1161111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 29 degrees (pulse: 1161111 ns)
+Set PWM duty cycle to 1166666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 30 degrees (pulse: 1166666 ns)
+Set PWM duty cycle to 1172222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 31 degrees (pulse: 1172222 ns)
+Set PWM duty cycle to 1177777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 32 degrees (pulse: 1177777 ns)
+Set PWM duty cycle to 1183333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 33 degrees (pulse: 1183333 ns)
+Set PWM duty cycle to 1188888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 34 degrees (pulse: 1188888 ns)
+Set PWM duty cycle to 1194444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 35 degrees (pulse: 1194444 ns)
+Set PWM duty cycle to 1200000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 36 degrees (pulse: 1200000 ns)
+Set PWM duty cycle to 1205555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 37 degrees (pulse: 1205555 ns)
+Set PWM duty cycle to 1211111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 38 degrees (pulse: 1211111 ns)
+Set PWM duty cycle to 1216666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 39 degrees (pulse: 1216666 ns)
+Set PWM duty cycle to 1222222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 40 degrees (pulse: 1222222 ns)
+Set PWM duty cycle to 1227777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 41 degrees (pulse: 1227777 ns)
+Set PWM duty cycle to 1233333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 42 degrees (pulse: 1233333 ns)
+Set PWM duty cycle to 1238888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 43 degrees (pulse: 1238888 ns)
+Set PWM duty cycle to 1244444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 44 degrees (pulse: 1244444 ns)
+Set PWM duty cycle to 1250000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 45 degrees (pulse: 1250000 ns)
+Set PWM duty cycle to 1255555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 46 degrees (pulse: 1255555 ns)
+Set PWM duty cycle to 1261111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 47 degrees (pulse: 1261111 ns)
+Set PWM duty cycle to 1266666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 48 degrees (pulse: 1266666 ns)
+Set PWM duty cycle to 1272222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 49 degrees (pulse: 1272222 ns)
+Set PWM duty cycle to 1277777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 50 degrees (pulse: 1277777 ns)
+Set PWM duty cycle to 1283333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 51 degrees (pulse: 1283333 ns)
+Set PWM duty cycle to 1288888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 52 degrees (pulse: 1288888 ns)
+Set PWM duty cycle to 1294444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 53 degrees (pulse: 1294444 ns)
+Set PWM duty cycle to 1300000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 54 degrees (pulse: 1300000 ns)
+Set PWM duty cycle to 1305555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 55 degrees (pulse: 1305555 ns)
+Set PWM duty cycle to 1311111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 56 degrees (pulse: 1311111 ns)
+Set PWM duty cycle to 1316666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 57 degrees (pulse: 1316666 ns)
+Set PWM duty cycle to 1322222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 58 degrees (pulse: 1322222 ns)
+Set PWM duty cycle to 1327777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 59 degrees (pulse: 1327777 ns)
+Set PWM duty cycle to 1333333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 60 degrees (pulse: 1333333 ns)
+Set PWM duty cycle to 1338888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 61 degrees (pulse: 1338888 ns)
+Set PWM duty cycle to 1344444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 62 degrees (pulse: 1344444 ns)
+Set PWM duty cycle to 1350000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 63 degrees (pulse: 1350000 ns)
+Set PWM duty cycle to 1355555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 64 degrees (pulse: 1355555 ns)
+Set PWM duty cycle to 1361111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 65 degrees (pulse: 1361111 ns)
+Set PWM duty cycle to 1366666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 66 degrees (pulse: 1366666 ns)
+Set PWM duty cycle to 1372222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 67 degrees (pulse: 1372222 ns)
+Set PWM duty cycle to 1377777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 68 degrees (pulse: 1377777 ns)
+Set PWM duty cycle to 1383333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 69 degrees (pulse: 1383333 ns)
+Set PWM duty cycle to 1388888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 70 degrees (pulse: 1388888 ns)
+Set PWM duty cycle to 1394444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 71 degrees (pulse: 1394444 ns)
+Set PWM duty cycle to 1400000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 72 degrees (pulse: 1400000 ns)
+Set PWM duty cycle to 1405555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 73 degrees (pulse: 1405555 ns)
+Set PWM duty cycle to 1411111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 74 degrees (pulse: 1411111 ns)
+Set PWM duty cycle to 1416666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 75 degrees (pulse: 1416666 ns)
+Set PWM duty cycle to 1422222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 76 degrees (pulse: 1422222 ns)
+Set PWM duty cycle to 1427777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 77 degrees (pulse: 1427777 ns)
+Set PWM duty cycle to 1433333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 78 degrees (pulse: 1433333 ns)
+Set PWM duty cycle to 1438888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 79 degrees (pulse: 1438888 ns)
+Set PWM duty cycle to 1444444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 80 degrees (pulse: 1444444 ns)
+Set PWM duty cycle to 1450000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 81 degrees (pulse: 1450000 ns)
+Set PWM duty cycle to 1455555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 82 degrees (pulse: 1455555 ns)
+Set PWM duty cycle to 1461111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 83 degrees (pulse: 1461111 ns)
+Set PWM duty cycle to 1466666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 84 degrees (pulse: 1466666 ns)
+Set PWM duty cycle to 1472222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 85 degrees (pulse: 1472222 ns)
+Set PWM duty cycle to 1477777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 86 degrees (pulse: 1477777 ns)
+Set PWM duty cycle to 1483333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 87 degrees (pulse: 1483333 ns)
+Set PWM duty cycle to 1488888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 88 degrees (pulse: 1488888 ns)
+Set PWM duty cycle to 1494444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 89 degrees (pulse: 1494444 ns)
+Set PWM duty cycle to 1500000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 90 degrees (pulse: 1500000 ns)
+Set PWM duty cycle to 1505555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 91 degrees (pulse: 1505555 ns)
+Set PWM duty cycle to 1511111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 92 degrees (pulse: 1511111 ns)
+Set PWM duty cycle to 1516666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 93 degrees (pulse: 1516666 ns)
+Set PWM duty cycle to 1522222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 94 degrees (pulse: 1522222 ns)
+Set PWM duty cycle to 1527777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 95 degrees (pulse: 1527777 ns)
+Set PWM duty cycle to 1533333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 96 degrees (pulse: 1533333 ns)
+Set PWM duty cycle to 1538888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 97 degrees (pulse: 1538888 ns)
+Set PWM duty cycle to 1544444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 98 degrees (pulse: 1544444 ns)
+Set PWM duty cycle to 1550000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 99 degrees (pulse: 1550000 ns)
+Set PWM duty cycle to 1555555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 100 degrees (pulse: 1555555 ns)
+Set PWM duty cycle to 1561111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 101 degrees (pulse: 1561111 ns)
+Set PWM duty cycle to 1566666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 102 degrees (pulse: 1566666 ns)
+Set PWM duty cycle to 1572222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 103 degrees (pulse: 1572222 ns)
+Set PWM duty cycle to 1577777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 104 degrees (pulse: 1577777 ns)
+Set PWM duty cycle to 1583333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 105 degrees (pulse: 1583333 ns)
+Set PWM duty cycle to 1588888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 106 degrees (pulse: 1588888 ns)
+Set PWM duty cycle to 1594444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 107 degrees (pulse: 1594444 ns)
+Set PWM duty cycle to 1600000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 108 degrees (pulse: 1600000 ns)
+Set PWM duty cycle to 1605555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 109 degrees (pulse: 1605555 ns)
+Set PWM duty cycle to 1611111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 110 degrees (pulse: 1611111 ns)
+Set PWM duty cycle to 1616666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 111 degrees (pulse: 1616666 ns)
+Set PWM duty cycle to 1622222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 112 degrees (pulse: 1622222 ns)
+Set PWM duty cycle to 1627777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 113 degrees (pulse: 1627777 ns)
+Set PWM duty cycle to 1633333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 114 degrees (pulse: 1633333 ns)
+Set PWM duty cycle to 1638888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 115 degrees (pulse: 1638888 ns)
+Set PWM duty cycle to 1644444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 116 degrees (pulse: 1644444 ns)
+Set PWM duty cycle to 1650000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 117 degrees (pulse: 1650000 ns)
+Set PWM duty cycle to 1655555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 118 degrees (pulse: 1655555 ns)
+Set PWM duty cycle to 1661111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 119 degrees (pulse: 1661111 ns)
+Set PWM duty cycle to 1666666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 120 degrees (pulse: 1666666 ns)
+Set PWM duty cycle to 1672222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 121 degrees (pulse: 1672222 ns)
+Set PWM duty cycle to 1677777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 122 degrees (pulse: 1677777 ns)
+Set PWM duty cycle to 1683333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 123 degrees (pulse: 1683333 ns)
+Set PWM duty cycle to 1688888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 124 degrees (pulse: 1688888 ns)
+Set PWM duty cycle to 1694444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 125 degrees (pulse: 1694444 ns)
+Set PWM duty cycle to 1700000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 126 degrees (pulse: 1700000 ns)
+Set PWM duty cycle to 1705555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 127 degrees (pulse: 1705555 ns)
+Set PWM duty cycle to 1711111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 128 degrees (pulse: 1711111 ns)
+Set PWM duty cycle to 1716666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 129 degrees (pulse: 1716666 ns)
+Set PWM duty cycle to 1722222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 130 degrees (pulse: 1722222 ns)
+Set PWM duty cycle to 1727777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 131 degrees (pulse: 1727777 ns)
+Set PWM duty cycle to 1733333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 132 degrees (pulse: 1733333 ns)
+Set PWM duty cycle to 1738888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 133 degrees (pulse: 1738888 ns)
+Set PWM duty cycle to 1744444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 134 degrees (pulse: 1744444 ns)
+Set PWM duty cycle to 1750000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 135 degrees (pulse: 1750000 ns)
+Set PWM duty cycle to 1755555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 136 degrees (pulse: 1755555 ns)
+Set PWM duty cycle to 1761111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 137 degrees (pulse: 1761111 ns)
+Set PWM duty cycle to 1766666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 138 degrees (pulse: 1766666 ns)
+Set PWM duty cycle to 1772222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 139 degrees (pulse: 1772222 ns)
+Set PWM duty cycle to 1777777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 140 degrees (pulse: 1777777 ns)
+Set PWM duty cycle to 1783333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 141 degrees (pulse: 1783333 ns)
+Set PWM duty cycle to 1788888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 142 degrees (pulse: 1788888 ns)
+Set PWM duty cycle to 1794444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 143 degrees (pulse: 1794444 ns)
+Set PWM duty cycle to 1800000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 144 degrees (pulse: 1800000 ns)
+Set PWM duty cycle to 1805555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 145 degrees (pulse: 1805555 ns)
+Set PWM duty cycle to 1811111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 146 degrees (pulse: 1811111 ns)
+Set PWM duty cycle to 1816666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 147 degrees (pulse: 1816666 ns)
+Set PWM duty cycle to 1822222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 148 degrees (pulse: 1822222 ns)
+Set PWM duty cycle to 1827777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 149 degrees (pulse: 1827777 ns)
+Set PWM duty cycle to 1833333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 150 degrees (pulse: 1833333 ns)
+Set PWM duty cycle to 1838888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 151 degrees (pulse: 1838888 ns)
+Set PWM duty cycle to 1844444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 152 degrees (pulse: 1844444 ns)
+Set PWM duty cycle to 1850000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 153 degrees (pulse: 1850000 ns)
+Set PWM duty cycle to 1855555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 154 degrees (pulse: 1855555 ns)
+Set PWM duty cycle to 1861111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 155 degrees (pulse: 1861111 ns)
+Set PWM duty cycle to 1866666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 156 degrees (pulse: 1866666 ns)
+Set PWM duty cycle to 1872222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 157 degrees (pulse: 1872222 ns)
+Set PWM duty cycle to 1877777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 158 degrees (pulse: 1877777 ns)
+Set PWM duty cycle to 1883333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 159 degrees (pulse: 1883333 ns)
+Set PWM duty cycle to 1888888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 160 degrees (pulse: 1888888 ns)
+Set PWM duty cycle to 1894444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 161 degrees (pulse: 1894444 ns)
+Set PWM duty cycle to 1900000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 162 degrees (pulse: 1900000 ns)
+Set PWM duty cycle to 1905555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 163 degrees (pulse: 1905555 ns)
+Set PWM duty cycle to 1911111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 164 degrees (pulse: 1911111 ns)
+Set PWM duty cycle to 1916666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 165 degrees (pulse: 1916666 ns)
+Set PWM duty cycle to 1922222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 166 degrees (pulse: 1922222 ns)
+Set PWM duty cycle to 1927777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 167 degrees (pulse: 1927777 ns)
+Set PWM duty cycle to 1933333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 168 degrees (pulse: 1933333 ns)
+Set PWM duty cycle to 1938888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 169 degrees (pulse: 1938888 ns)
+Set PWM duty cycle to 1944444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 170 degrees (pulse: 1944444 ns)
+Set PWM duty cycle to 1950000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 171 degrees (pulse: 1950000 ns)
+Set PWM duty cycle to 1955555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 172 degrees (pulse: 1955555 ns)
+Set PWM duty cycle to 1961111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 173 degrees (pulse: 1961111 ns)
+Set PWM duty cycle to 1966666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 174 degrees (pulse: 1966666 ns)
+Set PWM duty cycle to 1972222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 175 degrees (pulse: 1972222 ns)
+Set PWM duty cycle to 1977777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 176 degrees (pulse: 1977777 ns)
+Set PWM duty cycle to 1983333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 177 degrees (pulse: 1983333 ns)
+Set PWM duty cycle to 1988888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 178 degrees (pulse: 1988888 ns)
+Set PWM duty cycle to 1994444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 179 degrees (pulse: 1994444 ns)
+Set PWM duty cycle to 2000000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 180 degrees (pulse: 2000000 ns)
+
+--- Moving from 180° to 0° ---
+Set PWM duty cycle to 2000000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 180 degrees (pulse: 2000000 ns)
+Set PWM duty cycle to 1994444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 179 degrees (pulse: 1994444 ns)
+Set PWM duty cycle to 1988888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 178 degrees (pulse: 1988888 ns)
+Set PWM duty cycle to 1983333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 177 degrees (pulse: 1983333 ns)
+Set PWM duty cycle to 1977777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 176 degrees (pulse: 1977777 ns)
+Set PWM duty cycle to 1972222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 175 degrees (pulse: 1972222 ns)
+Set PWM duty cycle to 1966666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 174 degrees (pulse: 1966666 ns)
+Set PWM duty cycle to 1961111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 173 degrees (pulse: 1961111 ns)
+Set PWM duty cycle to 1955555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 172 degrees (pulse: 1955555 ns)
+Set PWM duty cycle to 1950000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 171 degrees (pulse: 1950000 ns)
+Set PWM duty cycle to 1944444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 170 degrees (pulse: 1944444 ns)
+Set PWM duty cycle to 1938888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 169 degrees (pulse: 1938888 ns)
+Set PWM duty cycle to 1933333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 168 degrees (pulse: 1933333 ns)
+Set PWM duty cycle to 1927777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 167 degrees (pulse: 1927777 ns)
+Set PWM duty cycle to 1922222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 166 degrees (pulse: 1922222 ns)
+Set PWM duty cycle to 1916666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 165 degrees (pulse: 1916666 ns)
+Set PWM duty cycle to 1911111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 164 degrees (pulse: 1911111 ns)
+Set PWM duty cycle to 1905555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 163 degrees (pulse: 1905555 ns)
+Set PWM duty cycle to 1900000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 162 degrees (pulse: 1900000 ns)
+Set PWM duty cycle to 1894444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 161 degrees (pulse: 1894444 ns)
+Set PWM duty cycle to 1888888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 160 degrees (pulse: 1888888 ns)
+Set PWM duty cycle to 1883333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 159 degrees (pulse: 1883333 ns)
+Set PWM duty cycle to 1877777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 158 degrees (pulse: 1877777 ns)
+Set PWM duty cycle to 1872222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 157 degrees (pulse: 1872222 ns)
+Set PWM duty cycle to 1866666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 156 degrees (pulse: 1866666 ns)
+Set PWM duty cycle to 1861111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 155 degrees (pulse: 1861111 ns)
+Set PWM duty cycle to 1855555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 154 degrees (pulse: 1855555 ns)
+Set PWM duty cycle to 1850000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 153 degrees (pulse: 1850000 ns)
+Set PWM duty cycle to 1844444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 152 degrees (pulse: 1844444 ns)
+Set PWM duty cycle to 1838888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 151 degrees (pulse: 1838888 ns)
+Set PWM duty cycle to 1833333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 150 degrees (pulse: 1833333 ns)
+Set PWM duty cycle to 1827777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 149 degrees (pulse: 1827777 ns)
+Set PWM duty cycle to 1822222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 148 degrees (pulse: 1822222 ns)
+Set PWM duty cycle to 1816666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 147 degrees (pulse: 1816666 ns)
+Set PWM duty cycle to 1811111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 146 degrees (pulse: 1811111 ns)
+Set PWM duty cycle to 1805555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 145 degrees (pulse: 1805555 ns)
+Set PWM duty cycle to 1800000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 144 degrees (pulse: 1800000 ns)
+Set PWM duty cycle to 1794444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 143 degrees (pulse: 1794444 ns)
+Set PWM duty cycle to 1788888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 142 degrees (pulse: 1788888 ns)
+Set PWM duty cycle to 1783333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 141 degrees (pulse: 1783333 ns)
+Set PWM duty cycle to 1777777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 140 degrees (pulse: 1777777 ns)
+Set PWM duty cycle to 1772222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 139 degrees (pulse: 1772222 ns)
+Set PWM duty cycle to 1766666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 138 degrees (pulse: 1766666 ns)
+Set PWM duty cycle to 1761111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 137 degrees (pulse: 1761111 ns)
+Set PWM duty cycle to 1755555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 136 degrees (pulse: 1755555 ns)
+Set PWM duty cycle to 1750000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 135 degrees (pulse: 1750000 ns)
+Set PWM duty cycle to 1744444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 134 degrees (pulse: 1744444 ns)
+Set PWM duty cycle to 1738888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 133 degrees (pulse: 1738888 ns)
+Set PWM duty cycle to 1733333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 132 degrees (pulse: 1733333 ns)
+Set PWM duty cycle to 1727777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 131 degrees (pulse: 1727777 ns)
+Set PWM duty cycle to 1722222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 130 degrees (pulse: 1722222 ns)
+Set PWM duty cycle to 1716666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 129 degrees (pulse: 1716666 ns)
+Set PWM duty cycle to 1711111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 128 degrees (pulse: 1711111 ns)
+Set PWM duty cycle to 1705555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 127 degrees (pulse: 1705555 ns)
+Set PWM duty cycle to 1700000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 126 degrees (pulse: 1700000 ns)
+Set PWM duty cycle to 1694444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 125 degrees (pulse: 1694444 ns)
+Set PWM duty cycle to 1688888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 124 degrees (pulse: 1688888 ns)
+Set PWM duty cycle to 1683333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 123 degrees (pulse: 1683333 ns)
+Set PWM duty cycle to 1677777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 122 degrees (pulse: 1677777 ns)
+Set PWM duty cycle to 1672222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 121 degrees (pulse: 1672222 ns)
+Set PWM duty cycle to 1666666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 120 degrees (pulse: 1666666 ns)
+Set PWM duty cycle to 1661111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 119 degrees (pulse: 1661111 ns)
+Set PWM duty cycle to 1655555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 118 degrees (pulse: 1655555 ns)
+Set PWM duty cycle to 1650000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 117 degrees (pulse: 1650000 ns)
+Set PWM duty cycle to 1644444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 116 degrees (pulse: 1644444 ns)
+Set PWM duty cycle to 1638888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 115 degrees (pulse: 1638888 ns)
+Set PWM duty cycle to 1633333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 114 degrees (pulse: 1633333 ns)
+Set PWM duty cycle to 1627777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 113 degrees (pulse: 1627777 ns)
+Set PWM duty cycle to 1622222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 112 degrees (pulse: 1622222 ns)
+Set PWM duty cycle to 1616666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 111 degrees (pulse: 1616666 ns)
+Set PWM duty cycle to 1611111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 110 degrees (pulse: 1611111 ns)
+Set PWM duty cycle to 1605555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 109 degrees (pulse: 1605555 ns)
+Set PWM duty cycle to 1600000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 108 degrees (pulse: 1600000 ns)
+Set PWM duty cycle to 1594444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 107 degrees (pulse: 1594444 ns)
+Set PWM duty cycle to 1588888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 106 degrees (pulse: 1588888 ns)
+Set PWM duty cycle to 1583333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 105 degrees (pulse: 1583333 ns)
+Set PWM duty cycle to 1577777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 104 degrees (pulse: 1577777 ns)
+Set PWM duty cycle to 1572222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 103 degrees (pulse: 1572222 ns)
+Set PWM duty cycle to 1566666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 102 degrees (pulse: 1566666 ns)
+Set PWM duty cycle to 1561111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 101 degrees (pulse: 1561111 ns)
+Set PWM duty cycle to 1555555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 100 degrees (pulse: 1555555 ns)
+Set PWM duty cycle to 1550000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 99 degrees (pulse: 1550000 ns)
+Set PWM duty cycle to 1544444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 98 degrees (pulse: 1544444 ns)
+Set PWM duty cycle to 1538888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 97 degrees (pulse: 1538888 ns)
+Set PWM duty cycle to 1533333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 96 degrees (pulse: 1533333 ns)
+Set PWM duty cycle to 1527777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 95 degrees (pulse: 1527777 ns)
+Set PWM duty cycle to 1522222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 94 degrees (pulse: 1522222 ns)
+Set PWM duty cycle to 1516666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 93 degrees (pulse: 1516666 ns)
+Set PWM duty cycle to 1511111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 92 degrees (pulse: 1511111 ns)
+Set PWM duty cycle to 1505555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 91 degrees (pulse: 1505555 ns)
+Set PWM duty cycle to 1500000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 90 degrees (pulse: 1500000 ns)
+Set PWM duty cycle to 1494444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 89 degrees (pulse: 1494444 ns)
+Set PWM duty cycle to 1488888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 88 degrees (pulse: 1488888 ns)
+Set PWM duty cycle to 1483333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 87 degrees (pulse: 1483333 ns)
+Set PWM duty cycle to 1477777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 86 degrees (pulse: 1477777 ns)
+Set PWM duty cycle to 1472222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 85 degrees (pulse: 1472222 ns)
+Set PWM duty cycle to 1466666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 84 degrees (pulse: 1466666 ns)
+Set PWM duty cycle to 1461111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 83 degrees (pulse: 1461111 ns)
+Set PWM duty cycle to 1455555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 82 degrees (pulse: 1455555 ns)
+Set PWM duty cycle to 1450000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 81 degrees (pulse: 1450000 ns)
+Set PWM duty cycle to 1444444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 80 degrees (pulse: 1444444 ns)
+Set PWM duty cycle to 1438888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 79 degrees (pulse: 1438888 ns)
+Set PWM duty cycle to 1433333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 78 degrees (pulse: 1433333 ns)
+Set PWM duty cycle to 1427777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 77 degrees (pulse: 1427777 ns)
+Set PWM duty cycle to 1422222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 76 degrees (pulse: 1422222 ns)
+Set PWM duty cycle to 1416666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 75 degrees (pulse: 1416666 ns)
+Set PWM duty cycle to 1411111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 74 degrees (pulse: 1411111 ns)
+Set PWM duty cycle to 1405555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 73 degrees (pulse: 1405555 ns)
+Set PWM duty cycle to 1400000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 72 degrees (pulse: 1400000 ns)
+Set PWM duty cycle to 1394444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 71 degrees (pulse: 1394444 ns)
+Set PWM duty cycle to 1388888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 70 degrees (pulse: 1388888 ns)
+Set PWM duty cycle to 1383333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 69 degrees (pulse: 1383333 ns)
+Set PWM duty cycle to 1377777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 68 degrees (pulse: 1377777 ns)
+Set PWM duty cycle to 1372222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 67 degrees (pulse: 1372222 ns)
+Set PWM duty cycle to 1366666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 66 degrees (pulse: 1366666 ns)
+Set PWM duty cycle to 1361111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 65 degrees (pulse: 1361111 ns)
+Set PWM duty cycle to 1355555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 64 degrees (pulse: 1355555 ns)
+Set PWM duty cycle to 1350000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 63 degrees (pulse: 1350000 ns)
+Set PWM duty cycle to 1344444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 62 degrees (pulse: 1344444 ns)
+Set PWM duty cycle to 1338888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 61 degrees (pulse: 1338888 ns)
+Set PWM duty cycle to 1333333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 60 degrees (pulse: 1333333 ns)
+Set PWM duty cycle to 1327777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 59 degrees (pulse: 1327777 ns)
+Set PWM duty cycle to 1322222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 58 degrees (pulse: 1322222 ns)
+Set PWM duty cycle to 1316666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 57 degrees (pulse: 1316666 ns)
+Set PWM duty cycle to 1311111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 56 degrees (pulse: 1311111 ns)
+Set PWM duty cycle to 1305555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 55 degrees (pulse: 1305555 ns)
+Set PWM duty cycle to 1300000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 54 degrees (pulse: 1300000 ns)
+Set PWM duty cycle to 1294444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 53 degrees (pulse: 1294444 ns)
+Set PWM duty cycle to 1288888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 52 degrees (pulse: 1288888 ns)
+Set PWM duty cycle to 1283333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 51 degrees (pulse: 1283333 ns)
+Set PWM duty cycle to 1277777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 50 degrees (pulse: 1277777 ns)
+Set PWM duty cycle to 1272222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 49 degrees (pulse: 1272222 ns)
+Set PWM duty cycle to 1266666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 48 degrees (pulse: 1266666 ns)
+Set PWM duty cycle to 1261111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 47 degrees (pulse: 1261111 ns)
+Set PWM duty cycle to 1255555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 46 degrees (pulse: 1255555 ns)
+Set PWM duty cycle to 1250000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 45 degrees (pulse: 1250000 ns)
+Set PWM duty cycle to 1244444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 44 degrees (pulse: 1244444 ns)
+Set PWM duty cycle to 1238888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 43 degrees (pulse: 1238888 ns)
+Set PWM duty cycle to 1233333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 42 degrees (pulse: 1233333 ns)
+Set PWM duty cycle to 1227777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 41 degrees (pulse: 1227777 ns)
+Set PWM duty cycle to 1222222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 40 degrees (pulse: 1222222 ns)
+Set PWM duty cycle to 1216666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 39 degrees (pulse: 1216666 ns)
+Set PWM duty cycle to 1211111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 38 degrees (pulse: 1211111 ns)
+Set PWM duty cycle to 1205555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 37 degrees (pulse: 1205555 ns)
+Set PWM duty cycle to 1200000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 36 degrees (pulse: 1200000 ns)
+Set PWM duty cycle to 1194444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 35 degrees (pulse: 1194444 ns)
+Set PWM duty cycle to 1188888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 34 degrees (pulse: 1188888 ns)
+Set PWM duty cycle to 1183333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 33 degrees (pulse: 1183333 ns)
+Set PWM duty cycle to 1177777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 32 degrees (pulse: 1177777 ns)
+Set PWM duty cycle to 1172222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 31 degrees (pulse: 1172222 ns)
+Set PWM duty cycle to 1166666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 30 degrees (pulse: 1166666 ns)
+Set PWM duty cycle to 1161111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 29 degrees (pulse: 1161111 ns)
+Set PWM duty cycle to 1155555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 28 degrees (pulse: 1155555 ns)
+Set PWM duty cycle to 1150000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 27 degrees (pulse: 1150000 ns)
+Set PWM duty cycle to 1144444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 26 degrees (pulse: 1144444 ns)
+Set PWM duty cycle to 1138888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 25 degrees (pulse: 1138888 ns)
+Set PWM duty cycle to 1133333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 24 degrees (pulse: 1133333 ns)
+Set PWM duty cycle to 1127777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 23 degrees (pulse: 1127777 ns)
+Set PWM duty cycle to 1122222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 22 degrees (pulse: 1122222 ns)
+Set PWM duty cycle to 1116666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 21 degrees (pulse: 1116666 ns)
+Set PWM duty cycle to 1111111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 20 degrees (pulse: 1111111 ns)
+Set PWM duty cycle to 1105555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 19 degrees (pulse: 1105555 ns)
+Set PWM duty cycle to 1100000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 18 degrees (pulse: 1100000 ns)
+Set PWM duty cycle to 1094444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 17 degrees (pulse: 1094444 ns)
+Set PWM duty cycle to 1088888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 16 degrees (pulse: 1088888 ns)
+Set PWM duty cycle to 1083333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 15 degrees (pulse: 1083333 ns)
+Set PWM duty cycle to 1077777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 14 degrees (pulse: 1077777 ns)
+Set PWM duty cycle to 1072222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 13 degrees (pulse: 1072222 ns)
+Set PWM duty cycle to 1066666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 12 degrees (pulse: 1066666 ns)
+Set PWM duty cycle to 1061111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 11 degrees (pulse: 1061111 ns)
+Set PWM duty cycle to 1055555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 10 degrees (pulse: 1055555 ns)
+Set PWM duty cycle to 1050000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 9 degrees (pulse: 1050000 ns)
+Set PWM duty cycle to 1044444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 8 degrees (pulse: 1044444 ns)
+Set PWM duty cycle to 1038888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 7 degrees (pulse: 1038888 ns)
+Set PWM duty cycle to 1033333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 6 degrees (pulse: 1033333 ns)
+Set PWM duty cycle to 1027777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 5 degrees (pulse: 1027777 ns)
+Set PWM duty cycle to 1022222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 4 degrees (pulse: 1022222 ns)
+Set PWM duty cycle to 1016666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 3 degrees (pulse: 1016666 ns)
+Set PWM duty cycle to 1011111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 2 degrees (pulse: 1011111 ns)
+Set PWM duty cycle to 1005555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 1 degrees (pulse: 1005555 ns)
+Set PWM duty cycle to 1000000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 0 degrees (pulse: 1000000 ns)
+
+--- Moving from 0° to 180° ---
+Set PWM duty cycle to 1000000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 0 degrees (pulse: 1000000 ns)
+Set PWM duty cycle to 1005555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 1 degrees (pulse: 1005555 ns)
+Set PWM duty cycle to 1011111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 2 degrees (pulse: 1011111 ns)
+Set PWM duty cycle to 1016666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 3 degrees (pulse: 1016666 ns)
+Set PWM duty cycle to 1022222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 4 degrees (pulse: 1022222 ns)
+Set PWM duty cycle to 1027777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 5 degrees (pulse: 1027777 ns)
+Set PWM duty cycle to 1033333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 6 degrees (pulse: 1033333 ns)
+Set PWM duty cycle to 1038888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 7 degrees (pulse: 1038888 ns)
+Set PWM duty cycle to 1044444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 8 degrees (pulse: 1044444 ns)
+Set PWM duty cycle to 1050000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 9 degrees (pulse: 1050000 ns)
+Set PWM duty cycle to 1055555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 10 degrees (pulse: 1055555 ns)
+Set PWM duty cycle to 1061111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 11 degrees (pulse: 1061111 ns)
+Set PWM duty cycle to 1066666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 12 degrees (pulse: 1066666 ns)
+Set PWM duty cycle to 1072222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 13 degrees (pulse: 1072222 ns)
+Set PWM duty cycle to 1077777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 14 degrees (pulse: 1077777 ns)
+Set PWM duty cycle to 1083333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 15 degrees (pulse: 1083333 ns)
+Set PWM duty cycle to 1088888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 16 degrees (pulse: 1088888 ns)
+Set PWM duty cycle to 1094444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 17 degrees (pulse: 1094444 ns)
+Set PWM duty cycle to 1100000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 18 degrees (pulse: 1100000 ns)
+Set PWM duty cycle to 1105555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 19 degrees (pulse: 1105555 ns)
+Set PWM duty cycle to 1111111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 20 degrees (pulse: 1111111 ns)
+Set PWM duty cycle to 1116666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 21 degrees (pulse: 1116666 ns)
+Set PWM duty cycle to 1122222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 22 degrees (pulse: 1122222 ns)
+Set PWM duty cycle to 1127777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 23 degrees (pulse: 1127777 ns)
+Set PWM duty cycle to 1133333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 24 degrees (pulse: 1133333 ns)
+Set PWM duty cycle to 1138888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 25 degrees (pulse: 1138888 ns)
+Set PWM duty cycle to 1144444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 26 degrees (pulse: 1144444 ns)
+Set PWM duty cycle to 1150000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 27 degrees (pulse: 1150000 ns)
+Set PWM duty cycle to 1155555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 28 degrees (pulse: 1155555 ns)
+Set PWM duty cycle to 1161111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 29 degrees (pulse: 1161111 ns)
+Set PWM duty cycle to 1166666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 30 degrees (pulse: 1166666 ns)
+Set PWM duty cycle to 1172222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 31 degrees (pulse: 1172222 ns)
+Set PWM duty cycle to 1177777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 32 degrees (pulse: 1177777 ns)
+Set PWM duty cycle to 1183333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 33 degrees (pulse: 1183333 ns)
+Set PWM duty cycle to 1188888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 34 degrees (pulse: 1188888 ns)
+Set PWM duty cycle to 1194444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 35 degrees (pulse: 1194444 ns)
+Set PWM duty cycle to 1200000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 36 degrees (pulse: 1200000 ns)
+Set PWM duty cycle to 1205555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 37 degrees (pulse: 1205555 ns)
+Set PWM duty cycle to 1211111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 38 degrees (pulse: 1211111 ns)
+Set PWM duty cycle to 1216666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 39 degrees (pulse: 1216666 ns)
+Set PWM duty cycle to 1222222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 40 degrees (pulse: 1222222 ns)
+Set PWM duty cycle to 1227777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 41 degrees (pulse: 1227777 ns)
+Set PWM duty cycle to 1233333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 42 degrees (pulse: 1233333 ns)
+Set PWM duty cycle to 1238888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 43 degrees (pulse: 1238888 ns)
+Set PWM duty cycle to 1244444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 44 degrees (pulse: 1244444 ns)
+Set PWM duty cycle to 1250000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 45 degrees (pulse: 1250000 ns)
+Set PWM duty cycle to 1255555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 46 degrees (pulse: 1255555 ns)
+Set PWM duty cycle to 1261111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 47 degrees (pulse: 1261111 ns)
+Set PWM duty cycle to 1266666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 48 degrees (pulse: 1266666 ns)
+Set PWM duty cycle to 1272222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 49 degrees (pulse: 1272222 ns)
+Set PWM duty cycle to 1277777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 50 degrees (pulse: 1277777 ns)
+Set PWM duty cycle to 1283333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 51 degrees (pulse: 1283333 ns)
+Set PWM duty cycle to 1288888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 52 degrees (pulse: 1288888 ns)
+Set PWM duty cycle to 1294444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 53 degrees (pulse: 1294444 ns)
+Set PWM duty cycle to 1300000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 54 degrees (pulse: 1300000 ns)
+Set PWM duty cycle to 1305555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 55 degrees (pulse: 1305555 ns)
+Set PWM duty cycle to 1311111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 56 degrees (pulse: 1311111 ns)
+Set PWM duty cycle to 1316666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 57 degrees (pulse: 1316666 ns)
+Set PWM duty cycle to 1322222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 58 degrees (pulse: 1322222 ns)
+Set PWM duty cycle to 1327777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 59 degrees (pulse: 1327777 ns)
+Set PWM duty cycle to 1333333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 60 degrees (pulse: 1333333 ns)
+Set PWM duty cycle to 1338888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 61 degrees (pulse: 1338888 ns)
+Set PWM duty cycle to 1344444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 62 degrees (pulse: 1344444 ns)
+Set PWM duty cycle to 1350000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 63 degrees (pulse: 1350000 ns)
+Set PWM duty cycle to 1355555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 64 degrees (pulse: 1355555 ns)
+Set PWM duty cycle to 1361111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 65 degrees (pulse: 1361111 ns)
+Set PWM duty cycle to 1366666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 66 degrees (pulse: 1366666 ns)
+Set PWM duty cycle to 1372222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 67 degrees (pulse: 1372222 ns)
+Set PWM duty cycle to 1377777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 68 degrees (pulse: 1377777 ns)
+Set PWM duty cycle to 1383333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 69 degrees (pulse: 1383333 ns)
+Set PWM duty cycle to 1388888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 70 degrees (pulse: 1388888 ns)
+Set PWM duty cycle to 1394444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 71 degrees (pulse: 1394444 ns)
+Set PWM duty cycle to 1400000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 72 degrees (pulse: 1400000 ns)
+Set PWM duty cycle to 1405555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 73 degrees (pulse: 1405555 ns)
+Set PWM duty cycle to 1411111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 74 degrees (pulse: 1411111 ns)
+Set PWM duty cycle to 1416666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 75 degrees (pulse: 1416666 ns)
+Set PWM duty cycle to 1422222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 76 degrees (pulse: 1422222 ns)
+Set PWM duty cycle to 1427777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 77 degrees (pulse: 1427777 ns)
+Set PWM duty cycle to 1433333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 78 degrees (pulse: 1433333 ns)
+Set PWM duty cycle to 1438888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 79 degrees (pulse: 1438888 ns)
+Set PWM duty cycle to 1444444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 80 degrees (pulse: 1444444 ns)
+Set PWM duty cycle to 1450000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 81 degrees (pulse: 1450000 ns)
+Set PWM duty cycle to 1455555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 82 degrees (pulse: 1455555 ns)
+Set PWM duty cycle to 1461111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 83 degrees (pulse: 1461111 ns)
+Set PWM duty cycle to 1466666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 84 degrees (pulse: 1466666 ns)
+Set PWM duty cycle to 1472222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 85 degrees (pulse: 1472222 ns)
+Set PWM duty cycle to 1477777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 86 degrees (pulse: 1477777 ns)
+Set PWM duty cycle to 1483333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 87 degrees (pulse: 1483333 ns)
+Set PWM duty cycle to 1488888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 88 degrees (pulse: 1488888 ns)
+Set PWM duty cycle to 1494444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 89 degrees (pulse: 1494444 ns)
+Set PWM duty cycle to 1500000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 90 degrees (pulse: 1500000 ns)
+Set PWM duty cycle to 1505555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 91 degrees (pulse: 1505555 ns)
+Set PWM duty cycle to 1511111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 92 degrees (pulse: 1511111 ns)
+Set PWM duty cycle to 1516666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 93 degrees (pulse: 1516666 ns)
+Set PWM duty cycle to 1522222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 94 degrees (pulse: 1522222 ns)
+Set PWM duty cycle to 1527777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 95 degrees (pulse: 1527777 ns)
+Set PWM duty cycle to 1533333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 96 degrees (pulse: 1533333 ns)
+Set PWM duty cycle to 1538888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 97 degrees (pulse: 1538888 ns)
+Set PWM duty cycle to 1544444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 98 degrees (pulse: 1544444 ns)
+Set PWM duty cycle to 1550000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 99 degrees (pulse: 1550000 ns)
+Set PWM duty cycle to 1555555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 100 degrees (pulse: 1555555 ns)
+Set PWM duty cycle to 1561111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 101 degrees (pulse: 1561111 ns)
+Set PWM duty cycle to 1566666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 102 degrees (pulse: 1566666 ns)
+Set PWM duty cycle to 1572222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 103 degrees (pulse: 1572222 ns)
+Set PWM duty cycle to 1577777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 104 degrees (pulse: 1577777 ns)
+Set PWM duty cycle to 1583333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 105 degrees (pulse: 1583333 ns)
+Set PWM duty cycle to 1588888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 106 degrees (pulse: 1588888 ns)
+Set PWM duty cycle to 1594444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 107 degrees (pulse: 1594444 ns)
+Set PWM duty cycle to 1600000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 108 degrees (pulse: 1600000 ns)
+Set PWM duty cycle to 1605555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 109 degrees (pulse: 1605555 ns)
+Set PWM duty cycle to 1611111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 110 degrees (pulse: 1611111 ns)
+Set PWM duty cycle to 1616666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 111 degrees (pulse: 1616666 ns)
+Set PWM duty cycle to 1622222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 112 degrees (pulse: 1622222 ns)
+Set PWM duty cycle to 1627777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 113 degrees (pulse: 1627777 ns)
+Set PWM duty cycle to 1633333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 114 degrees (pulse: 1633333 ns)
+Set PWM duty cycle to 1638888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 115 degrees (pulse: 1638888 ns)
+Set PWM duty cycle to 1644444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 116 degrees (pulse: 1644444 ns)
+Set PWM duty cycle to 1650000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 117 degrees (pulse: 1650000 ns)
+Set PWM duty cycle to 1655555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 118 degrees (pulse: 1655555 ns)
+Set PWM duty cycle to 1661111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 119 degrees (pulse: 1661111 ns)
+Set PWM duty cycle to 1666666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 120 degrees (pulse: 1666666 ns)
+Set PWM duty cycle to 1672222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 121 degrees (pulse: 1672222 ns)
+Set PWM duty cycle to 1677777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 122 degrees (pulse: 1677777 ns)
+Set PWM duty cycle to 1683333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 123 degrees (pulse: 1683333 ns)
+Set PWM duty cycle to 1688888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 124 degrees (pulse: 1688888 ns)
+Set PWM duty cycle to 1694444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 125 degrees (pulse: 1694444 ns)
+Set PWM duty cycle to 1700000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 126 degrees (pulse: 1700000 ns)
+Set PWM duty cycle to 1705555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 127 degrees (pulse: 1705555 ns)
+Set PWM duty cycle to 1711111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 128 degrees (pulse: 1711111 ns)
+Set PWM duty cycle to 1716666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 129 degrees (pulse: 1716666 ns)
+Set PWM duty cycle to 1722222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 130 degrees (pulse: 1722222 ns)
+Set PWM duty cycle to 1727777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 131 degrees (pulse: 1727777 ns)
+Set PWM duty cycle to 1733333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 132 degrees (pulse: 1733333 ns)
+Set PWM duty cycle to 1738888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 133 degrees (pulse: 1738888 ns)
+Set PWM duty cycle to 1744444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 134 degrees (pulse: 1744444 ns)
+Set PWM duty cycle to 1750000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 135 degrees (pulse: 1750000 ns)
+Set PWM duty cycle to 1755555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 136 degrees (pulse: 1755555 ns)
+Set PWM duty cycle to 1761111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 137 degrees (pulse: 1761111 ns)
+Set PWM duty cycle to 1766666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 138 degrees (pulse: 1766666 ns)
+Set PWM duty cycle to 1772222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 139 degrees (pulse: 1772222 ns)
+Set PWM duty cycle to 1777777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 140 degrees (pulse: 1777777 ns)
+Set PWM duty cycle to 1783333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 141 degrees (pulse: 1783333 ns)
+Set PWM duty cycle to 1788888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 142 degrees (pulse: 1788888 ns)
+Set PWM duty cycle to 1794444 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 143 degrees (pulse: 1794444 ns)
+Set PWM duty cycle to 1800000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 144 degrees (pulse: 1800000 ns)
+Set PWM duty cycle to 1805555 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 145 degrees (pulse: 1805555 ns)
+Set PWM duty cycle to 1811111 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 146 degrees (pulse: 1811111 ns)
+Set PWM duty cycle to 1816666 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 147 degrees (pulse: 1816666 ns)
+Set PWM duty cycle to 1822222 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 148 degrees (pulse: 1822222 ns)
+Set PWM duty cycle to 1827777 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 149 degrees (pulse: 1827777 ns)
+Set PWM duty cycle to 1833333 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 150 degrees (pulse: 1833333 ns)
+Set PWM duty cycle to 1838888 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 151 degrees (pulse: 1838888 ns)
+
+Received signal 2. Shutting down gracefully...
+
+Shutting down servo...
+Set PWM duty cycle to 1500000 ns for channel 0
+Enabled PWM channel 0
+Servo moved to 90 degrees (pulse: 1500000 ns)
+Disabled PWM channel 0
+Servo disabled
+Disabled PWM channel 0
+Successfully unexported PWM channel 0 on chip 0
+Servo deinitialized successfully.
+Servo deinitialized. Goodbye!
